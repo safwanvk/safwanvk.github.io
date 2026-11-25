@@ -33,7 +33,7 @@ export const projects: Project[] = [
     name: "Clip OS",
     href: "https://clip-os.onrender.com/",
     description:
-      "FastAPI ops ledger for clip marketplaces: score campaigns, enqueue cuts to a local or Neon-backed worker (FFmpeg/Whisper), then human review, publish, and submit within the marketplace window.",
+      "Personal ops ledger for clip marketplaces: score campaigns, enqueue cuts to a local or Neon-backed worker (FFmpeg/Whisper), then human review, publish, and submit within the marketplace window.",
     codeUrl: "https://github.com/safwanvk/clip-os",
     secondaryUrl: "https://github.com/safwanvk/clip-os#readme",
     secondaryLabel: "Readme",
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     name: "Content OS",
     href: "https://content-os-wog9.onrender.com/",
     description:
-      "FastAPI ops app for multi-page affiliate content: Today board, optional Ollama drafts, human approve, batch render via FFmpeg worker and object storage, plus publish and commission ledger crons.",
+      "Personal ops app for multi-page affiliate content: Today board, optional Ollama drafts, human approve, batch render via FFmpeg worker and object storage, plus publish and commission ledger crons.",
     codeUrl: "https://github.com/safwanvk/content-os",
     secondaryUrl: "https://github.com/safwanvk/content-os#readme",
     secondaryLabel: "Readme",
